@@ -1,0 +1,39 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "DOILLABS Push",
+  "description": "One-click PCB quote at DOILLABS - export Gerber/Drill and open an instant quote.",
+  "description_full": "Export Gerber and Excellon drill files from the current board and get an instant PCB quote at DOILLABS (doillabs.com) with a single click.\n\n- Zero configuration: one toolbar button does export -> upload -> open quote\n- Privacy by design: files travel over HTTPS, are kept in server memory for at most 15 minutes, and are deleted immediately once your browser workspace receives them\n- No external Python dependencies; works with the bundled KiCad Python (KiCad 7/8/9)\n\nDOILLABS is a Korean PCB manufacturing service - prototypes from 1 piece to production, with free automated design checks.\n\n한국 PCB 제조 도일랩스의 원클릭 견적 플러그인입니다. 버튼 한 번으로 Gerber·드릴 파일을 내보내 즉시 견적을 받아보세요. 전송 파일은 서버 메모리에 최대 15분만 보관되며 수령 즉시 삭제됩니다.",
+  "identifier": "com.doillabs.push",
+  "type": "plugin",
+  "author": {
+    "name": "DOILLABS",
+    "contact": {
+      "web": "https://doillabs.com"
+    }
+  },
+  "maintainer": {
+    "name": "DOILLABS",
+    "contact": {
+      "web": "https://doillabs.com"
+    }
+  },
+  "license": "MIT",
+  "resources": {
+    "homepage": "https://doillabs.com/tools/kicad",
+    "repository": "https://github.com/joo092174-crypto/doillabs-push-kicad"
+  },
+  "tags": [
+    "pcb",
+    "quote",
+    "manufacturing",
+    "gerber",
+    "fabrication"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "status": "stable",
+      "kicad_version": "7.0"
+    }
+  ]
+}
